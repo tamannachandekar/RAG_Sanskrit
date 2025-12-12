@@ -1,0 +1,7 @@
+sentence-transformers
+faiss-cpu
+gpt4all
+chromadb
+indic-nlp-library
+pdfplumber
+numpy
